@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PIXELCRAFT — Jasa Pembuatan Website &amp; Aplikasi</title>
+  <meta name="description" content="Pesan website atau aplikasi sesuai kebutuhanmu. Website mulai Rp100 ribuan, aplikasi mulai Rp300 ribuan. Isi formulir dan kirim detail project lewat WhatsApp.">
+  <meta name="theme-color" content="#101A18">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101A18'/%3E%3Cpath d='M9 8h9a5 5 0 0 1 0 10h-4v6H9z' fill='%23D6A85F'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="PIXELCRAFT, kembali ke atas">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#213630"/><path d="M9 8h9a5 5 0 0 1 0 10h-4v6H9z" fill="#D6A85F"/><rect x="20" y="20" width="4" height="4" fill="#2D8B7C"/></svg>
+        <span class="brand-text">
+          <strong>PIXELCRAFT</strong>
+          <small>Digital Service</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#proses">Proses</a>
+        <a href="#faq">FAQ</a>
+        <a href="#pesan" class="nav-cta">Pesan</a>
+      </nav>
+
+      <span class="status" aria-label="Status: open order"><i aria-hidden="true"></i>Open order</span>
+
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Buka menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="hero-kicker">Website &amp; Application Development</p>
+        <h1>Wujudkan ide digitalmu jadi kenyataan.</h1>
+        <p class="hero-lead">Pesan website atau aplikasi sesuai kebutuhanmu. Isi formulir pemesanan dan kirim detail project langsung melalui WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#pesan">Mulai pesan</a>
+          <a class="btn btn-ghost" href="#portfolio">Lihat portfolio</a>
+        </div>
+        <p class="tagline">Your Idea, Our Development.</p>
+      </div>
+
+      <div class="hero-prices" aria-label="Harga mulai">
+        <article class="price-card price-web">
+          <span class="price-label">Website</span>
+          <p class="price-value"><small>mulai</small> Rp100 ribuan</p>
+          <p class="price-note">Landing page, company profile, toko online, dan lainnya.</p>
+        </article>
+        <article class="price-card price-app">
+          <span class="price-label">Aplikasi</span>
+          <p class="price-value"><small>mulai</small> Rp300 ribuan</p>
+          <p class="price-note">Aplikasi web, dashboard admin, dan Android APK.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section class="section wrap" id="portfolio">
+      <div class="section-head reveal">
+        <h2>Project yang sudah dikerjakan</h2>
+        <p>Beberapa hasil kerja nyata: dari aplikasi belajar musik sampai toko digital dan scanner sampah pintar.</p>
+      </div>
+
+      <div class="carousel reveal" id="carousel" role="region" aria-roledescription="carousel" aria-label="Portfolio project">
+        <div class="carousel-viewport" id="viewport">
+          <div class="carousel-track" id="track">
+
+            <!-- FRAME 1: tiga screenshot portrait 9:16 -->
+            <div class="slide slide-trio" role="group" aria-roledescription="slide" aria-label="1 dari 3: Portfolio project">
+              <figure class="phone">
+                <img src="assets/project-musik.webp" alt="Aplikasi belajar musik: dashboard dengan studio gitar, piano, drum, dan bass" width="702" height="1600" loading="eager" decoding="async">
+              </figure>
+              <figure class="phone">
+                <img src="assets/project-jewel-store.webp" alt="Website toko online JEWEL STORE untuk akun Mobile Legends" width="702" height="1600" loading="eager" decoding="async">
+              </figure>
+              <figure class="phone">
+                <img src="assets/project-admin-dashboard.webp" alt="Dashboard admin dengan statistik pesanan dan grafik pendapatan" width="702" height="1600" loading="eager" decoding="async">
+              </figure>
+            </div>
+
+            <!-- FRAME 2: Digital Store (satu screenshot full-frame) -->
+            <div class="slide slide-single" role="group" aria-roledescription="slide" aria-label="2 dari 3: Digital Store">
+              <img src="assets/project-friky-store.webp" alt="Web Digital Store: Catatan Akun ML milik Friky Store" width="2000" height="1116" decoding="async">
+            </div>
+
+            <!-- FRAME 3: ECOSCAN (satu screenshot full-frame) -->
+            <div class="slide slide-single" role="group" aria-roledescription="slide" aria-label="3 dari 3: ECOSCAN">
+              <img src="assets/project-ecoscan.webp" alt="ECOSCAN UIN: web scan sampah pintar dengan peta tempat sampah" width="2000" height="1126" decoding="async">
+            </div>
+
+            <!-- Salinan frame 1 agar perpindahan dari frame 3 ke frame 1 tetap searah (diisi oleh script.js) -->
+          </div>
+          <button class="arrow arrow-prev" id="prevBtn" type="button" aria-label="Slide sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="arrow arrow-next" id="nextBtn" type="button" aria-label="Slide berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+
+        <div class="carousel-foot">
+          <div class="carousel-caption" id="caption" aria-live="polite">
+            <strong id="capTitle">Portfolio project</strong>
+            <span id="capText">Aplikasi belajar musik, toko online JEWEL STORE, dan dashboard admin.</span>
+            <small class="cap-hint">Geser atau seret untuk pindah slide. Klik gambar untuk memperbesar.</small>
+          </div>
+          <button class="playpause" id="playPause" type="button" aria-label="Jeda slide otomatis" aria-pressed="false">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>
+          </button>
+          <div class="dots" role="tablist" aria-label="Pilih slide">
+            <button class="dot is-active" role="tab" aria-selected="true" aria-label="Slide 1: Portfolio project"></button>
+            <button class="dot" role="tab" aria-selected="false" aria-label="Slide 2: Digital Store"></button>
+            <button class="dot" role="tab" aria-selected="false" aria-label="Slide 3: ECOSCAN"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KATALOG ============ -->
+    <section class="section wrap" id="layanan">
+      <div class="section-head reveal">
+        <h2>Layanan dan harga mulai</h2>
+        <p>Pilih jenis layanan yang paling dekat dengan kebutuhanmu. Harga akhir bergantung pada fitur dan tingkat kesulitan project.</p>
+      </div>
+
+      <div class="filters reveal" role="tablist" aria-label="Filter layanan">
+        <button type="button" class="filter is-active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+        <button type="button" class="filter" data-filter="Website" role="tab" aria-selected="false">Website</button>
+        <button type="button" class="filter" data-filter="Aplikasi" role="tab" aria-selected="false">Aplikasi</button>
+      </div>
+
+      <div class="catalog" id="catalog">
+        <article class="service reveal" data-service="Website Landing Page / Portfolio" data-type="Website" data-group="Website">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 14h6"/></svg>
+          <h3>Website Landing Page / Portfolio</h3>
+          <p>Satu halaman rapi untuk memperkenalkan diri, usaha, atau karya.</p>
+          <div class="service-foot"><span class="price">Rp100.000</span><button type="button" class="pick">Pilih</button></div>
+        </article>
+
+        <article class="service reveal" data-service="Company Profile" data-type="Website" data-group="Website">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/></svg>
+          <h3>Company Profile</h3>
+          <p>Profil usaha lengkap dengan layanan, tim, dan kontak.</p>
+          <div class="service-foot"><span class="price">Rp200.000</span><button type="button" class="pick">Pilih</button></div>
+        </article>
+
+        <article class="service reveal" data-service="Website Sekolah / Kampus" data-type="Website" data-group="Website">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/></svg>
+          <h3>Website Sekolah / Kampus</h3>
+          <p>Informasi, berita, dan profil lembaga pendidikan dalam satu situs.</p>
+          <div class="service-foot"><span class="price">Rp250.000</span><button type="button" class="pick">Pilih</button></div>
+        </article>
+
+        <article class="service reveal" data-service="Website Online Store" data-type="Website" data-group="Website">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 8H6.2M9 20h.01M17 20h.01"/></svg>
+          <h3>Website Online Store</h3>
+          <p>Etalase produk, keranjang, dan pemesanan untuk jualan online.</p>
+          <div class="service-foot"><span class="price">Rp150.000</span><button type="button" class="pick">Pilih</button></div>
+        </article>
+
+        <article class="service reveal" data-service="Admin Dashboard" data-type="Aplikasi Web" data-group="Aplikasi">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg>
+          <h3>Admin Dashboard</h3>
+          <p>Kelola data, laporan, dan pesanan dari satu panel.</p>
+          <div class="service-foot"><span class="price">Rp250.000</span><button type="button" class="pick">Pilih</button></div>
+        </article>
+
+        <article class="service reveal" data-service="Website Database" data-type="Website" data-group="Website">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+          <h3>Website Database</h3>
+          <p>Website dengan penyimpanan data dan konten yang bisa dikelola.</p>
+          <div class="service-foot"><span class="price">Rp300.000</span><button type="button" class="pick">Pilih</button></div>
+        </article>
+
+        <article class="service reveal" data-service="Web Application" data-type="Aplikasi Web" data-group="Aplikasi">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>
+          <h3>Web Application</h3>
+          <p>Aplikasi berbasis web dengan login dan fitur sesuai kebutuhan.</p>
+          <div class="service-foot"><span class="price">Rp300.000</span><button type="button" class="pick">Pilih</button></div>
+        </article>
+
+        <article class="service reveal" data-service="Android APK" data-type="Aplikasi Android (APK)" data-group="Aplikasi">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg>
+          <h3>Android APK</h3>
+          <p>Aplikasi Android siap pasang, dari desain sampai file APK.</p>
+          <div class="service-foot"><span class="price">Rp300.000</span><button type="button" class="pick">Pilih</button></div>
+        </article>
+      </div>
+
+      <p class="catalog-note reveal">Harga di atas adalah harga mulai. Harga akhir ditentukan setelah detail fitur dan tingkat kesulitan project dikonfirmasi.</p>
+    </section>
+
+    <!-- ============ FORM PEMESANAN ============ -->
+    <section class="section wrap" id="pesan">
+      <div class="order-layout">
+        <div class="section-head order-intro reveal">
+          <h2>Formulir pemesanan</h2>
+          <p>Ceritakan project-mu selengkap mungkin. Setelah dikirim, WhatsApp akan terbuka dengan pesan order yang sudah terisi otomatis.</p>
+          <ul class="order-tips">
+            <li>Kolom bertanda <b aria-hidden="true">*</b> wajib diisi.</li>
+            <li>Belum punya gambaran desain? Tulis saja idenya di deskripsi.</li>
+            <li>Detail harga dan estimasi waktu dikonfirmasi lewat WhatsApp.</li>
+          </ul>
+        </div>
+
+        <form class="order-form reveal" id="orderForm" novalidate autocomplete="on">
+          <div class="chip-selected" id="serviceChip" hidden>
+            <span>Layanan dipilih: <b id="serviceChipText"></b></span>
+            <button type="button" id="serviceChipClear" aria-label="Hapus pilihan layanan">Hapus</button>
+          </div>
+
+          <fieldset>
+            <legend>Data pemesan</legend>
+            <div class="grid-2">
+              <div class="field">
+                <label for="nama">Nama pemesan <b>*</b></label>
+                <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama lengkap" required>
+                <p class="err" data-for="nama"></p>
+              </div>
+              <div class="field">
+                <label for="wa">Nomor WhatsApp <b>*</b></label>
+                <input id="wa" name="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="08123456789" required>
+                <p class="err" data-for="wa"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Tentang project</legend>
+            <div class="grid-2">
+              <div class="field">
+                <label for="jenis">Jenis pesanan <b>*</b></label>
+                <select id="jenis" name="jenis" required>
+                  <option value="">Pilih jenis pesanan</option>
+                  <option>Website</option>
+                  <option>Aplikasi Web</option>
+                  <option>Aplikasi Android (APK)</option>
+                  <option>Website + Aplikasi</option>
+                </select>
+                <p class="err" data-for="jenis"></p>
+              </div>
+              <div class="field">
+                <label for="project">Nama project atau usaha <b>*</b></label>
+                <input id="project" name="project" type="text" placeholder="Contoh: Toko Kopi Senja" required>
+                <p class="err" data-for="project"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="label" id="fiturLabel">Fitur yang dibutuhkan <b>*</b> <em>(pilih minimal satu)</em></span>
+              <div class="checks" role="group" aria-labelledby="fiturLabel">
+                <label class="check"><input type="checkbox" name="fitur" value="Login / Register"><span>Login / Register</span></label>
+                <label class="check"><input type="checkbox" name="fitur" value="Dashboard Admin"><span>Dashboard Admin</span></label>
+                <label class="check"><input type="checkbox" name="fitur" value="Database"><span>Database</span></label>
+                <label class="check"><input type="checkbox" name="fitur" value="Kelola produk / data (CRUD)"><span>Kelola produk / data (CRUD)</span></label>
+                <label class="check"><input type="checkbox" name="fitur" value="Keranjang dan pemesanan"><span>Keranjang dan pemesanan</span></label>
+                <label class="check"><input type="checkbox" name="fitur" value="Pembayaran online"><span>Pembayaran online</span></label>
+                <label class="check"><input type="checkbox" name="fitur" value="Notifikasi WhatsApp"><span>Notifikasi WhatsApp</span></label>
+                <label class="check"><input type="checkbox" name="fitur" value="Fitur lainnya" id="fiturLain"><span>Fitur lainnya</span></label>
+              </div>
+              <p class="err" data-for="fitur"></p>
+            </div>
+
+            <div class="field">
+              <label for="deskripsi">Deskripsi kebutuhan project <b>*</b></label>
+              <textarea id="deskripsi" name="deskripsi" rows="5" maxlength="1200" placeholder="Jelaskan tujuan project, siapa penggunanya, dan fitur yang kamu bayangkan." required></textarea>
+              <p class="counter"><span id="descCount">0</span>/1200</p>
+              <p class="err" data-for="deskripsi"></p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Budget dan waktu</legend>
+            <div class="grid-2">
+              <div class="field">
+                <label for="budget">Budget <b>*</b></label>
+                <select id="budget" name="budget" required>
+                  <option value="">Pilih kisaran budget</option>
+                  <option>Di bawah Rp100.000</option>
+                  <option>Rp100.000 – Rp300.000</option>
+                  <option>Rp300.000 – Rp500.000</option>
+                  <option>Rp500.000 – Rp1.000.000</option>
+                  <option>Di atas Rp1.000.000</option>
+                  <option>Belum tahu, ingin diskusi dulu</option>
+                </select>
+                <p class="err" data-for="budget"></p>
+              </div>
+              <div class="field">
+                <label for="target">Target pengerjaan <b>*</b></label>
+                <select id="target" name="target" required>
+                  <option value="">Pilih target waktu</option>
+                  <option>Secepatnya (1–3 hari)</option>
+                  <option>Sekitar 1 minggu</option>
+                  <option>Sekitar 2 minggu</option>
+                  <option>Sekitar 1 bulan</option>
+                  <option>Fleksibel</option>
+                </select>
+                <p class="err" data-for="target"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Tambahan</legend>
+            <div class="field">
+              <label for="referensi">Link referensi desain</label>
+              <input id="referensi" name="referensi" type="url" inputmode="url" placeholder="https://contoh.com (opsional)">
+              <p class="err" data-for="referensi"></p>
+            </div>
+            <div class="field">
+              <label for="catatan">Catatan tambahan</label>
+              <textarea id="catatan" name="catatan" rows="3" placeholder="Hal lain yang perlu kami tahu (opsional)"></textarea>
+            </div>
+          </fieldset>
+
+          <p class="form-alert" id="formAlert" role="alert" hidden></p>
+
+          <div class="form-tools">
+            <button type="button" class="btn btn-ghost" id="previewBtn">Lihat pratinjau pesan</button>
+            <button type="button" class="btn btn-ghost" id="resetBtn">Kosongkan form</button>
+          </div>
+
+          <button type="submit" class="btn btn-gold btn-block" id="submitBtn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.4-4.6A8.5 8.5 0 1 1 8.6 18.6z"/></svg>
+            Kirim Detail Order
+          </button>
+          <p class="form-hint"><span id="draftState">Draft tersimpan otomatis di perangkat ini.</span> Data tidak dikirim ke server, hanya lewat WhatsApp-mu.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ PROSES ============ -->
+    <section class="section wrap" id="proses">
+      <div class="section-head reveal">
+        <h2>Empat langkah dari ide sampai jadi</h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-no">01</span>
+          <h3>Isi Form</h3>
+          <p>Pelanggan mengisi kebutuhan project.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-no">02</span>
+          <h3>Konfirmasi</h3>
+          <p>Detail kebutuhan, harga, dan estimasi waktu dikonfirmasi.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-no">03</span>
+          <h3>Development</h3>
+          <p>Project mulai dikerjakan sesuai kesepakatan.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-no">04</span>
+          <h3>Serah Terima</h3>
+          <p>Demo, revisi sesuai kesepakatan, dan penyerahan project.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section wrap" id="faq">
+      <div class="section-head reveal">
+        <h2>Pertanyaan yang sering muncul</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Berapa harga akhir project saya?</summary>
+          <p>Harga di katalog adalah harga mulai. Harga akhir bergantung pada fitur dan tingkat kesulitan, dan dikonfirmasi lewat WhatsApp sebelum pengerjaan dimulai.</p>
+        </details>
+        <details>
+          <summary>Bagaimana cara memesan?</summary>
+          <p>Isi formulir pemesanan, lalu tekan Kirim Detail Order. WhatsApp akan terbuka dengan pesan yang sudah terisi, tinggal kamu kirim ke admin.</p>
+        </details>
+        <details>
+          <summary>Apa yang terjadi setelah saya mengirim pesan?</summary>
+          <p>Admin mengonfirmasi detail kebutuhan, harga, dan estimasi waktu. Setelah sepakat, project mulai dikerjakan.</p>
+        </details>
+        <details>
+          <summary>Apakah bisa revisi?</summary>
+          <p>Bisa. Revisi dilakukan sesuai kesepakatan saat tahap serah terima, setelah demo project.</p>
+        </details>
+        <details>
+          <summary>Belum punya gambaran desain, bagaimana?</summary>
+          <p>Tidak masalah. Tulis idemu di kolom deskripsi, atau lampirkan link referensi desain yang kamu suka.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#213630"/><path d="M9 8h9a5 5 0 0 1 0 10h-4v6H9z" fill="#D6A85F"/><rect x="20" y="20" width="4" height="4" fill="#2D8B7C"/></svg>
+        <div>
+          <strong>PIXELCRAFT</strong>
+          <span>Digital Service</span>
+        </div>
+      </div>
+      <p class="footer-desc">Website &amp; Application Development</p>
+      <p class="footer-copy">© <span id="year">2026</span> PIXELCRAFT. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Pratinjau gambar">
+    <button class="dlg-close" type="button" data-close aria-label="Tutup">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+  </dialog>
+
+  <dialog class="preview" id="previewDlg" aria-labelledby="previewTitle">
+    <h3 id="previewTitle">Pratinjau pesan WhatsApp</h3>
+    <pre id="previewText"></pre>
+    <div class="preview-actions">
+      <button type="button" class="btn btn-ghost" id="copyMsg">Salin pesan</button>
+      <button type="button" class="btn btn-gold" id="closePreview">Tutup</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
