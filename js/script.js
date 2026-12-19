@@ -10,7 +10,7 @@
    Contoh nomor 0812-3456-7890  ->  "6281234567890"
    (awalan 0 diganti 62)
    --------------------------------------------------------- */
-const ADMIN_WHATSAPP = "628xxxxxxxxxx";
+const ADMIN_WHATSAPP = "6282175664743";
 
 /* Pengaturan carousel */
 const AUTOPLAY_MS = 2000;      // jeda antar slide
